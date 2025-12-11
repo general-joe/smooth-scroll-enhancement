@@ -1,0 +1,83 @@
+/* Smooth Scroll with Fixed Header */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ADD smooth scroll behavior here */
+html {
+  /* Add scroll-behavior property */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Fixed Header - needs position: fixed */
+.fixed-header {
+  /* Make this header fixed */
+  position: fixed;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  width: 100%;
+  z-index: 1000;
+  padding: 15px 0;
+}
+
+.fixed-header nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.fixed-header a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.fixed-header a:hover {
+  background: rgba(255,255,255,0.1);
+  color: #00d4ff;
+}
+
+/* Main Content - needs padding-top for fixed header */
+main {
+  /* Add padding-top to account for fixed header */
+  padding-top: 90px;
+}
+
+section {
+  min-height: 100vh;
+  padding: 100px 40px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section:nth-child(odd) {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+section:nth-child(even) {
+  background: #f8f9fa;
+  color: #333;
+}
+
+section h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+section p {
+  font-size: 18px;
+  max-width: 600px;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
